@@ -1,0 +1,7 @@
+.vault-export-modal .ve-row { margin: 0.6em 0; }
+.vault-export-modal label { display: block; font-weight: 600; margin-bottom: 0.25em; }
+.vault-export-modal select, .vault-export-modal input[type="text"] { width: 100%; }
+.vault-export-modal .ve-preflight { border: 1px solid var(--background-modifier-border); border-radius: 6px; padding: 0.5em 0.75em; margin: 0.75em 0; font-size: 0.9em; max-height: 220px; overflow-y: auto; }
+.vault-export-modal .ve-preflight ul { margin: 0.25em 0 0.25em 1.2em; padding: 0; }
+.vault-export-modal .ve-status { min-height: 1.4em; margin-top: 0.5em; }
+.vault-export-modal .ve-actions { display: flex; justify-content: flex-end; gap: 0.5em; margin-top: 0.75em; }
