@@ -1,6 +1,6 @@
 {
   "name": "one-click-vault-export",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "One-click whole-vault export to a single DOCX or print-ready HTML file. No Pandoc, no LaTeX, no external tools.",
   "main": "main.js",
   "scripts": {

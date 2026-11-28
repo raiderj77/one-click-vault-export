@@ -114,7 +114,7 @@ class ExportModal extends Modal {
       text: "Pick a folder (or the whole vault) and a format. Notes are combined into a single document with a table of contents, backlinks become working internal links, and images are embedded. No Pandoc, no LaTeX, nothing to install.",
     });
 
-    const folders = ["", ...this.app.vault.getAllFolders().map((f) => f.path).sort()];
+    const folders = ["", ...this.app.vault.getAllLoadedFiles().filter((f): f is TFolder => f instanceof TFolder && f.path !== "/").map((f) => f.path).sort()];
     new Setting(contentEl)
       .setName("What to export")
       .addDropdown((d) => {
